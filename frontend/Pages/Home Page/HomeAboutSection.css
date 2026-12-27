@@ -1,0 +1,93 @@
+.home-about-section {
+  height: 100vh;
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+  /* width: 100vw; */
+  overflow: hidden;
+  /* جلوگیری از بیرون زدن محتوا */
+  box-sizing: border-box;
+}
+
+.home-about-section img {
+  flex-grow: 1;
+  flex-shrink: 1;
+  width: 40%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+  /* تنظیم تصویر به گونه‌ای که از کادر بیرون نزند */
+}
+
+.home-about-section-text {
+  flex-grow: 1;
+  flex-shrink: 1;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home-about-section .title {
+  color: #fa8453;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.home-about-section .description {
+  font-size: 1.1rem;
+  line-height: 2;
+  color: #333;
+  margin-bottom: 2rem;
+  font-family: sans-serif;
+}
+
+.home-about-section .learn-more-btn {
+  background: linear-gradient(to right, #fa8453, #ff5733);
+  padding: 0.8rem 2rem;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+
+}
+
+.home-about-section .learn-more-btn:hover {
+  background: linear-gradient(to right, #fa8453, #4f7cb8);
+  color: #fff;
+}
+
+/* Mediaproperties */
+@media (max-width: 600px) {
+  .home-about-section {
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    max-width: 100vw;
+  }
+
+  .home-about-section img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    /* نمایش تصویر در اندازه 100% */
+  }
+
+  .home-about-section-text {
+    width: 90%;
+    text-align: center;
+    /* وسط چین کردن متن در موبایل */
+  }
+
+  .home-about-section .learn-more-btn {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1.2rem;
+  }
+
+
+}

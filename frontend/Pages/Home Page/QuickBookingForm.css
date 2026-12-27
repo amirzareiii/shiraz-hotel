@@ -1,0 +1,37 @@
+.inputContainer {
+  display: flex;
+  gap: 10px;
+  /* فاصله بین دو فیلد */
+}
+
+.customInput {
+  font-family: sans-serif;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 45%;
+  /* عرض هر فیلد */
+  font-size: 16px;
+  background: #4f7cb8;
+
+  &::placeholder {
+    color: #fff;
+    opacity: 1;
+  }
+}
+
+.emailInput {
+  font-family: sans-serif;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 95%;
+  /* عرض هر فیلد */
+  font-size: 16px;
+  background: #4f7cb8;
+
+  &::placeholder {
+    color: #fff;
+    opacity: 1;
+  }
+}

@@ -1,0 +1,115 @@
+.hero-section {
+  /* position: relative; */
+  height: 97vh;
+  margin-bottom: 7.5rem;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: url('../../images/4.webp') center/cover no-repeat;
+  margin-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.hero-title {
+  margin-top: 10rem;
+  color: white;
+  font-size: 3rem;
+  /* اندازه بزرگتر برای عنوان */
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+  color: white;
+  font-weight: 600;
+  font-size: 1.5rem;
+  /* اندازه فونت کوچکتر برای توضیحات */
+  max-width: 40rem;
+  margin-bottom: 1.5rem;
+}
+
+.box-button {
+  display: flex;
+  flex-direction: row;
+  gap: 35px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-button {
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 99px;
+  font-size: 1.125rem;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  box-shadow: 0 4px 10px #fa8453;
+}
+
+.hero-button:hover {
+  background: #4f7cb8;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+
+  .hero-section {
+    margin-bottom: 3.5rem;
+  }
+
+  .hero-overlay {
+    padding: 2rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+    /* کاهش اندازه فونت عنوان در صفحات کوچکتر */
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    /* کاهش اندازه فونت توضیحات در صفحات کوچکتر */
+  }
+
+  .box-button {
+    gap: 20px;
+  }
+
+  .hero-button {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-overlay {
+    padding: 1rem;
+  }
+
+  .hero-title {
+    font-size: 1.75rem;
+    /* کاهش اندازه فونت در صفحات خیلی کوچک */
+  }
+
+  .hero-subtitle {
+    font-size: 1.125rem;
+    /* کاهش اندازه فونت در صفحات خیلی کوچک */
+  }
+
+  .box-button {
+    gap: 10px;
+  }
+
+  .hero-button {
+    font-size: 0.875rem;
+    /* اندازه دکمه‌ها در صفحات خیلی کوچک */
+  }
+}
